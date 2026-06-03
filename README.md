@@ -35,7 +35,7 @@ La aplicación permite realizar conversiones de manera rápida mediante una inte
 
 Puedes acceder al proyecto aquí:
 
-[Ver proyecto](https://sarahsaltaren.github.io/calculadora-labubu/)
+[Ver proyecto](https://rensalta.github.io/Labubu-Metric-System/)
 
 ## Dato científico importante
 
